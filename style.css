@@ -1,0 +1,28 @@
+@font-face {
+    font-family: 'alienScript';
+    src: url('Cybertronianfinal-Regular.ttf');
+}
+
+body {
+    background: gray;
+    display: flex;
+    flex-direction: column;
+    color: lime;
+    font-family: monospace;
+    text-align: center;
+    width: 95vw;
+    height: 95vh;
+}
+
+.top-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.knob-container {
+    flex: 1 33%;
+}
+
+.dial-container {
+    flex: 1 67%;
+}
