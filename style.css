@@ -15,14 +15,135 @@ body {
 }
 
 .top-container {
+    flex: 1 40%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+}
+
+.on-off {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.on-off > img {
+    display: block;
+    width: 50%;
+    border-radius: 10px;
+    border: solid 1px gainsboro;
+}
+
+.knob-container {
+    flex: 1 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dial-container {
+    position: relative;
+    flex: 1 70%;
+    padding: 1rem;
+    background: white;
+    border: solid 3px black;
+    border-radius: 40px;
+    max-width: 50%;
+}
+
+.dial-indicator {
+    position: absolute;
+    width: 5px;
+    height: 100%;
+    background: red;
+    opacity: 0.5;
+    top: 0;
+    left: 138px;
+}
+
+.bottom-container {
+    flex: 1 60%;
+    display: flex;
+    flex-direction: column;
+    white-space: nowrap;
+}
+
+.bottom-subcontainer {
+    flex: 1 50%;
     display: flex;
     flex-direction: row;
 }
 
-.knob-container {
-    flex: 1 33%;
+.played-notes {
+    flex:1 85%;
+    display:flex;
+    flex-direction: row;
+    background: dimgray;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 3rem;
+    padding: 2rem;
 }
 
-.dial-container {
-    flex: 1 67%;
+.played-note {
+    height: 100px;
+    width: 100px;
+    background: purple;
+    border: solid 3px black;
+    border-radius: 40px;
+    margin: 0rem 0.25rem;
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+.buttons {
+    flex: 1 15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.play-button {
+    cursor: pointer;
+    background: blue;
+    padding: 1rem;
+    height: 50px;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.reset-button {
+    cursor: pointer;
+    background: red;
+    padding: 1rem;
+    height: 50px;
+    width: 100%;
+}
+
+.keyboard {
+    flex: 1 50%;
+    display: flex;
+    flex-direction: row;
+}
+
+.synth-button {
+    flex: auto;
+    cursor: pointer;
+    min-height: 30px;
+    background: pink;
+    border: solid 3px black;
+    border-radius: 40px;
+    margin: 0rem 0.25rem;
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
 }
