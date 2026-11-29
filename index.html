@@ -9,15 +9,43 @@
 </head>
 <body>
     <div class="top-container">
+        <div class="on-off">
+            <img src="toggle-off.jpg" id="off"/>
+            <img src="toggle-on.jpg" id="on" style="display: none"/>
+        </div>
         <div class="knob-container">
             <img src="radio-knob-cropped.png" id="radio-knob"/>
         </div>
         <div class="dial-container">
             <img src="radio dial cropped.jpg" />
+            <div class="dial-indicator" id="dial-indicator"></div>
         </div>
     </div>
     <div class="bottom-container">
-        <div class="synth-button"></div>
+        <div class="bottom-subcontainer">
+            <div class="played-notes" id="played-notes-container">
+            </div>
+            <div class="buttons">
+                <div class="play-button">PLAY</div>
+                <div class="reset-button">RESET</div>
+            </div>
+        </div>
+        
+        <div class="keyboard" id="keyboard">
+            <div class="synth-button" data-frequency=233.08 style="background: #f62121"></div>
+            <div class="synth-button" data-frequency=246.94 style="background: #f67621"></div>
+            <div class="synth-button" data-frequency=261.63 style="background: #dfa914"></div>
+            <div class="synth-button" data-frequency=277.18 style="background: #e1f621"></div>
+            <div class="synth-button" data-frequency=293.66 style="background: #53f621"></div>
+            <div class="synth-button" data-frequency=311.13 style="background: #009439"></div>
+            <div class="synth-button" data-frequency=329.63 style="background: #21ddf6"></div>
+            <div class="synth-button" data-frequency=349.23 style="background: #155fff"></div>
+            <div class="synth-button" data-frequency=369.99 style="background: #4f21f6"></div>
+            <div class="synth-button" data-frequency=392 style="background: #7e4dda"></div>
+            <div class="synth-button" data-frequency=415.3 style="background: #ff53da"></div>
+            <div class="synth-button" data-frequency=440 style="background: #f62168"></div>
+            <div class="synth-button" data-frequency=466.16 style="background: #960000"></div>
+        </div>
     </div>
 </body>
 </html>
